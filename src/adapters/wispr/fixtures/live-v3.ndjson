@@ -1,0 +1,7 @@
+{"meta":{"v":3,"clock":"recording_active_ms"}}
+{"id":"b9bb2f7d-0001","timestamp":"0:16","text":"Bom dia, vamos começar pela agenda de hoje.","speaker":{"id":1001,"source":"system","name":null},"liveProvider":{"provider":"soniox","relay":"v2"},"startEpochMs":1798493267342,"endEpochMs":1798493269742,"startRecordingMs":14360,"endRecordingMs":16760,"segment":0,"nativeLanguageEvidence":{"counts":[{"language":"pt","count":27}],"unknown_tokens":0,"total_tokens":27,"complete":true}}
+{"id":"36fc5d73-0002","timestamp":"0:23","text":" Você consegue usar o Fast Whisper da OpenAI? Minha placa de vídeo é lenta.","speaker":{"id":1002,"source":"system","name":"Ana"},"liveProvider":{"provider":"soniox","relay":"v2"},"startEpochMs":1798493269922,"endEpochMs":1798493276582,"startRecordingMs":16940,"endRecordingMs":23600,"segment":0}
+{"id":"marker-1798493278950-paused","timestamp":"18:27","marker":"paused","epochMs":1798493278950,"segment":0}
+{"meta":{"micEchoBlankingArm":"unset","micEchoDetected":false,"micEchoStrategy":"mute_no_gap_fill"}}
+{"id":"9a0c-0003","text":"Eu respondo depois.","speaker":{"id":0,"source":"mic"},"startEpochMs":1798493280000,"endEpochMs":1798493281000,"futureField":{"x":1}}
+{"truncated json
